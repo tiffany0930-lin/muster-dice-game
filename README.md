@@ -1,30 +1,23 @@
-# muster-dice-game
-A two-player dice game implemented in Java, featuring randomized dice rolls, automated scoring, and modular game design.
-## Overview
-This project was originally developed for CSCI 145 at Mt. San Antonio College in Spring 2025. It demonstrates Java programming, modular design, and algorithmic problem-solving.
-## Project Structure
-| File | Discription |
-| Main.java | Program entry point |
-| InitialChart.java | Displays game instructions and scoring rules |
-| Play.java | Manages gameplay and player scores |
-| Calculator.java | Calculates scores based on dice combinations |
-| RollSimulator.java | Generates random dice rolls |
-## Technologies and Skills
+# Muster Dice Game
+A two-player Java console-based dice game created as part of a college programming project. Players take turns rolling dice and earning points based on different dice combinations.
+
+## Technologies
+This project uses basic Java programming concepts to implement an interactive dice game:
+
 - Java
-- Modular Programming
 - Arrays
+- Modular Programming
 - Random Number Generation
 - Control Flow
-- Console Input and Output
-## How to Run
-Compile the Java files:
+- Console I/O
 
-```bash
-javac *.java
-```
+## Purpose
+This project demonstrates:
 
-Run the game:
+- Game logic implementation
+- Automated score calculation
+- Array manipulation
+- Algorithmic problem-solving
+- Handling user input and game states
 
-```bash
-java Main
-```
+Created as part of CSCI 145 at Mt. San Antonio College, Spring 2025.
